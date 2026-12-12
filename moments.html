@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moments — YYY</title>
+  <meta name="description" content="YYY 的日常与旅行影像。" />
+  <link rel="icon" type="image/svg+xml" href="assets/hiker.svg" />
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="archive">
+  <header class="topbar scrolled">
+    <a class="brand" href="index.html" data-bind="name">YYY</a>
+    <nav aria-label="页面导航">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="moments.html" aria-current="page">Moments</a>
+    </nav>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换深浅色主题" title="切换深浅色主题 (快捷键 T)">
+      <span class="theme-icon theme-icon-sun" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+      </span>
+      <span class="theme-icon theme-icon-moon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </span>
+    </button>
+  </header>
+  <main class="content">
+    <header class="archive-title">
+      <h1>Moments</h1>
+    </header>
+    <div class="photos" id="photos"></div>
+    <p class="credit" hidden>示例照片来自 <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+  </main>
+  <footer class="footer">
+    <p>© <span id="currentYear">2026</span> by <span data-bind="name">YYY</span></p>
+  </footer>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/moments.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

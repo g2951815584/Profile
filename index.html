@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YYY — 个人主页</title>
+  <meta name="description" content="YYY 的个人主页，关于代码、设计和生活。" />
+  <link rel="icon" type="image/svg+xml" href="assets/hiker.svg" />
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="home">
+  <header class="topbar">
+    <a class="brand" href="#home" data-bind="name">YYY</a>
+    <nav aria-label="页面导航">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#about">About</a>
+      <a href="moments.html">Moments</a>
+    </nav>
+    <button
+      type="button"
+      class="theme-toggle"
+      id="themeToggle"
+      aria-label="切换深浅色主题"
+      title="切换深浅色主题 (快捷键 T)"
+    >
+      <span class="theme-icon theme-icon-sun" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+      </span>
+      <span class="theme-icon theme-icon-moon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </span>
+    </button>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="profileName">
+      <h1 id="profileName" lang="en">Hi, I’m <span data-bind="name">YYY</span>.</h1>
+      <p data-bind="signature">“人真的可以改变彼此。”——萨莉·鲁尼《正常人》</p>
+      <button class="hero" type="button" aria-label="查看合影大图" aria-haspopup="dialog" disabled>
+        <img src="assets/hero.jpg" width="1296" height="729" alt="我和两位日本毛毛在兽聚上的合影" />
+      </button>
+    </section>
+
+    <nav class="social-links" id="socialLinks" aria-label="社交链接"></nav>
+
+    <div class="content">
+      <section id="about" aria-label="关于我">
+        <p>我正在尝试做些有意思的项目，发布在 <a data-social="github">GitHub</a> 和 <a data-social="x">X</a> 上。</p>
+      </section>
+
+      <section id="moments" aria-labelledby="momentsTitle">
+        <div class="moments-heading">
+          <h2 id="momentsTitle">Moments</h2>
+          <a class="view-all" href="moments.html">查看全部 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="photos" id="photos"></div>
+        <p class="credit" hidden>示例照片来自 <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="currentYear">2026</span> by <span data-bind="name">YYY</span></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/moments.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
