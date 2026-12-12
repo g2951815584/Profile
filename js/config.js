@@ -24,12 +24,12 @@ window.SITE_CONFIG = {
   socials: [
     {
       name: "GitHub",
-      url: "https://github.com/yourname",
+      url: "https://github.com/g2951815584",
       icon: "github",
     },
     {
       name: "X",
-      url: "https://x.com/yourname",
+      url: "https://x.com/Sturt_YYY",
       icon: "x",
     },
     {
