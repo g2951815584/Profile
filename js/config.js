@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   signature: "“人真的可以改变彼此。”——萨莉·鲁尼《正常人》",
 
   // 关于我正文在 index.html，这样 GitHub 和 X 可以保持为链接。
-  bio: "我正在尝试做些有意思的项目，发布在GitHub和X上。",
+  bio: "我正在尝试做些有意思的事情，发布在GitHub和X上。",
 
   // 联系邮箱（点击“邮箱”链接时自动复制）
   email: "g2951815584@gmail.com",
