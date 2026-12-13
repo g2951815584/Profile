@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
   bio: "我正在尝试做些有意思的项目，发布在GitHub和X上。",
 
   // 联系邮箱（点击“邮箱”链接时自动复制）
-  email: "hello@example.com",
+  email: "g2951815584@gmail.com",
 
   // 相册由 import-moments.cmd 生成，详见 MOMENTS.md。不要将原图放入网站目录。
 
